@@ -1,0 +1,118 @@
+/* Page Body */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background-color:#f5f5f5;
+}
+
+/* Header */
+header{
+background-color:#ff7043;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* Navigation Bar */
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* Section Styling */
+.section{
+padding:40px;
+text-align:center;
+}
+
+/* Headings */
+h2{
+color:#333;
+margin-bottom:20px;
+}
+
+/* Menu List */
+ul{
+list-style-type:none;
+padding:0;
+}
+
+ul li{
+background-color:#ffe0b2;
+width:250px;
+margin:10px auto;
+padding:10px;
+border-radius:6px;
+font-size:18px;
+}
+
+/* Images */
+img{
+width:300px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 0 5px gray;
+}
+
+/* Table */
+table{
+margin:auto;
+border-collapse:collapse;
+width:60%;
+background:white;
+}
+
+th, td{
+border:1px solid #333;
+padding:10px;
+text-align:center;
+}
+
+th{
+background-color:#ff7043;
+color:white;
+}
+
+/* Form */
+form{
+margin-top:20px;
+}
+
+input, select{
+padding:10px;
+margin:8px;
+width:200px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+input[type="submit"]{
+background-color:#ff7043;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+input[type="submit"]:hover{
+background-color:#e64a19;
+}
+
+/* Footer */
+footer{
+background-color:#333;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:30px;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact - Tasty Tiffin Center</title>
+<link rel="stylesheet" href="project.css">
+
+<script>
+function showMessage(event) {
+    event.preventDefault();
+    document.getElementById("message").innerText = "Order Confirmed!";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Tasty Tiffin Center</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="table.html">Price List</a>
+</nav>
+
+</header>
+
+<section class="section">
+
+<h2>Order Tiffin</h2>
+
+<form onsubmit="showMessage(event)">
+
+<input type="text" placeholder="Name" required>
+
+<input type="text" placeholder="Mobile Number" required>
+
+<select>
+<option>Breakfast</option>
+<option>Lunch</option>
+<option>Dinner</option>
+</select>
+
+<input type="submit" value="Order Now">
+
+</form>
+
+<p id="message" style="color: green; font-weight: bold;"></p>
+
+</section>
+
+<footer>
+<p>© 2026 Tasty Tiffin Center</p>
+</footer>
+
+</body>
+</html>
